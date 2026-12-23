@@ -1,0 +1,243 @@
+component	statistic	ours	paper
+TFP	T3 full	0.4835	0.483
+TFP	T3 nonAI to 2021	0.4720	0.472
+TFP	T3 AI to 2021	0.7471	0.747
+TFP	T3 nonAI after	-0.4110	-0.411
+TFP	T3 AI after	2.0101	2.01
+TFP	T4 interaction	2.1461	2.146
+TFP	T4 standard error	0.5988	0.599
+TFP	T4 constant	0.4537	0.454
+TFP	T4 R2	0.0923	0.092
+TFP	T5 interaction	0.9121	0.912
+TFP	T5 standard error	0.9873	0.987
+ALP	T3 full	1.4671	1.467
+ALP	T3 nonAI to 2021	1.2418	1.241
+ALP	T3 AI to 2021	2.9128	2.912
+ALP	T3 nonAI after	0.0191	0.02
+ALP	T3 AI after	2.9894	2.991
+ALP	T4 interaction	1.2993	1.3
+ALP	T4 standard error	0.6992	0.7
+ALP	T4 constant	1.4491	1.449
+ALP	T4 R2	0.1593	0.159
+ALP	T5 interaction	0.5484	0.55
+ALP	T5 standard error	0.5902	0.59
+Gross Output	T3 full	1.6873	1.687
+Gross Output	T3 nonAI to 2021	0.9983	0.998
+Gross Output	T3 AI to 2021	4.0332	4.033
+Gross Output	T3 nonAI after	2.9703	2.97
+Gross Output	T3 AI after	5.2882	5.288
+Gross Output	T4 interaction	-0.7170	-0.717
+Gross Output	T4 standard error	0.7719	0.772
+Gross Output	T4 constant	1.6972	1.697
+Gross Output	T4 R2	0.3242	0.324
+Gross Output	T5 interaction	-1.3915	-1.391
+Gross Output	T5 standard error	0.6841	0.684
+Total Capital	T3 full	0.4949	0.495
+Total Capital	T3 nonAI to 2021	0.3315	0.331
+Total Capital	T3 AI to 2021	1.2877	1.288
+Total Capital	T3 nonAI after	0.2963	0.296
+Total Capital	T3 AI after	0.7957	0.796
+Total Capital	T4 interaction	-0.4568	-0.457
+Total Capital	T4 standard error	0.3738	0.374
+Total Capital	T4 constant	0.5012	0.501
+Total Capital	T4 R2	0.5168	0.517
+Total Capital	T5 interaction	-0.4213	-0.421
+Total Capital	T5 standard error	0.2961	0.296
+Total Labor	T3 full	0.2473	0.247
+Total Labor	T3 nonAI to 2021	0.0695	0.069
+Total Labor	T3 AI to 2021	0.7421	0.742
+Total Labor	T3 nonAI after	0.9418	0.942
+Total Labor	T3 AI after	0.8563	0.856
+Total Labor	T4 interaction	-0.7581	-0.758
+Total Labor	T4 standard error	0.2423	0.242
+Total Labor	T4 constant	0.2579	0.258
+Total Labor	T4 R2	0.3683	0.368
+Total Labor	T5 interaction	-0.8589	-0.859
+Total Labor	T5 standard error	0.2544	0.254
+Intermediate Input	T3 full	0.4616	0.462
+Intermediate Input	T3 nonAI to 2021	0.1253	0.125
+Intermediate Input	T3 AI to 2021	1.2564	1.256
+Intermediate Input	T3 nonAI after	2.1428	2.143
+Intermediate Input	T3 AI after	1.6254	1.625
+Intermediate Input	T4 interaction	-1.6485	-1.649
+Intermediate Input	T4 standard error	0.5849	0.585
+Intermediate Input	T4 constant	0.4845	0.484
+Intermediate Input	T4 R2	0.1959	0.196
+Intermediate Input	T5 interaction	-1.0237	-1.024
+Intermediate Input	T5 standard error	0.8936	0.894
+Software	T3 full	0.1012	0.101
+Software	T3 nonAI to 2021	0.0571	0.057
+Software	T3 AI to 2021	0.2869	0.287
+Software	T3 nonAI after	0.0821	0.082
+Software	T3 AI after	0.3596	0.36
+Software	T4 interaction	0.0477	0.0477
+Software	T4 standard error	0.1304	0.13
+Software	T4 constant	0.1005	0.1
+Software	T4 R2	0.7056	0.706
+Software	T5 interaction	0.0910	0.091
+Software	T5 standard error	0.1003	0.1
+R&D	T3 full	0.0664	0.066
+R&D	T3 nonAI to 2021	0.0471	0.047
+R&D	T3 AI to 2021	0.1323	0.132
+R&D	T3 nonAI after	0.0953	0.095
+R&D	T3 AI after	0.2010	0.201
+R&D	T4 interaction	0.0205	0.0205
+R&D	T4 standard error	0.0269	0.0269
+R&D	T4 constant	0.0661	0.0661
+R&D	T4 R2	0.7743	0.774
+R&D	T5 interaction	0.0234	0.0234
+R&D	T5 standard error	0.0229	0.0229
+IT Hardware	T3 full	0.1096	0.11
+IT Hardware	T3 nonAI to 2021	0.0564	0.056
+IT Hardware	T3 AI to 2021	0.3809	0.381
+IT Hardware	T3 nonAI after	0.0135	0.014
+IT Hardware	T3 AI after	0.1933	0.193
+IT Hardware	T4 interaction	-0.1448	-0.145
+IT Hardware	T4 standard error	0.0333	0.0333
+IT Hardware	T4 constant	0.1116	0.112
+IT Hardware	T4 R2	0.6083	0.608
+IT Hardware	T5 interaction	-0.1523	-0.152
+IT Hardware	T5 standard error	0.0257	0.0257
+Computers	T3 full	0.0631	0.063
+Computers	T3 nonAI to 2021	0.0408	0.041
+Computers	T3 AI to 2021	0.1860	0.186
+Computers	T3 nonAI after	0.0054	0.005
+Computers	T3 AI after	0.0699	0.07
+Computers	T4 interaction	-0.0808	-0.0808
+Computers	T4 standard error	0.0388	0.0388
+Computers	T4 constant	0.0642	0.0642
+Computers	T4 R2	0.3621	0.362
+Computers	T5 interaction	-0.0977	-0.0977
+Computers	T5 standard error	0.0294	0.0294
+Communication Equipment	T3 full	0.0465	0.047
+Communication Equipment	T3 nonAI to 2021	0.0156	0.016
+Communication Equipment	T3 AI to 2021	0.1949	0.195
+Communication Equipment	T3 nonAI after	0.0082	0.008
+Communication Equipment	T3 AI after	0.1233	0.123
+Communication Equipment	T4 interaction	-0.0642	-0.0642
+Communication Equipment	T4 standard error	0.0261	0.0261
+Communication Equipment	T4 constant	0.0474	0.0474
+Communication Equipment	T4 R2	0.8895	0.889
+Communication Equipment	T5 interaction	-0.0548	-0.0548
+Communication Equipment	T5 standard error	0.0252	0.0252
+Instruments	T3 full	0.0095	0.009
+Instruments	T3 nonAI to 2021	0.0071	0.007
+Instruments	T3 AI to 2021	0.0201	0.02
+Instruments	T3 nonAI after	0.0099	0.01
+Instruments	T3 AI after	0.0085	0.008
+Instruments	T4 interaction	-0.0144	-0.0144
+Instruments	T4 standard error	0.0118	0.0118
+Instruments	T4 constant	0.0097	0.00968
+Instruments	T4 R2	0.7113	0.711
+Instruments	T5 interaction	-0.0045	-0.00454
+Instruments	T5 standard error	0.0098	0.00983
+Other Equipment	T3 full	0.0554	0.055
+Other Equipment	T3 nonAI to 2021	0.0601	0.06
+Other Equipment	T3 AI to 2021	0.0569	0.057
+Other Equipment	T3 nonAI after	0.0118	0.012
+Other Equipment	T3 AI after	-0.0254	-0.025
+Other Equipment	T4 interaction	-0.0339	-0.0339
+Other Equipment	T4 standard error	0.0771	0.0771
+Other Equipment	T4 constant	0.0558	0.0558
+Other Equipment	T4 R2	0.3733	0.373
+Other Equipment	T5 interaction	-0.0013	-0.00126
+Other Equipment	T5 standard error	0.0668	0.0668
+Structures, Land, Inventories	T3 full	0.0959	0.096
+Structures, Land, Inventories	T3 nonAI to 2021	0.0725	0.072
+Structures, Land, Inventories	T3 AI to 2021	0.2047	0.205
+Structures, Land, Inventories	T3 nonAI after	0.0869	0.087
+Structures, Land, Inventories	T3 AI after	0.1063	0.106
+Structures, Land, Inventories	T4 interaction	-0.1128	-0.113
+Structures, Land, Inventories	T4 standard error	0.0408	0.0408
+Structures, Land, Inventories	T4 constant	0.0974	0.0974
+Structures, Land, Inventories	T4 R2	0.2820	0.282
+Structures, Land, Inventories	T5 interaction	-0.1030	-0.103
+Structures, Land, Inventories	T5 standard error	0.0362	0.0362
+Transportation Equip	T3 full	0.0412	0.041
+Transportation Equip	T3 nonAI to 2021	0.0309	0.031
+Transportation Equip	T3 AI to 2021	0.1159	0.116
+Transportation Equip	T3 nonAI after	-0.0054	-0.005
+Transportation Equip	T3 AI after	-0.0816	-0.082
+Transportation Equip	T4 interaction	-0.1611	-0.161
+Transportation Equip	T4 standard error	0.1818	0.182
+Transportation Equip	T4 constant	0.0435	0.0435
+Transportation Equip	T4 R2	0.3591	0.359
+Transportation Equip	T5 interaction	-0.2285	-0.229
+Transportation Equip	T5 standard error	0.1456	0.146
+Entertainment Originals	T3 full	0.0158	0.016
+Entertainment Originals	T3 nonAI to 2021	0.0002	0
+Entertainment Originals	T3 AI to 2021	0.0900	0.09
+Entertainment Originals	T3 nonAI after	0.0023	0.002
+Entertainment Originals	T3 AI after	0.0341	0.034
+Entertainment Originals	T4 interaction	-0.0580	-0.058
+Entertainment Originals	T4 standard error	0.0426	0.0426
+Entertainment Originals	T4 constant	0.0166	0.0166
+Entertainment Originals	T4 R2	0.7697	0.77
+Entertainment Originals	T5 interaction	-0.0461	-0.0461
+Entertainment Originals	T5 standard error	0.0374	0.0374
+Other Capital	T3 full	0.2019	0.202
+Other Capital	T3 nonAI to 2021	0.1707	0.171
+Other Capital	T3 AI to 2021	0.3975	0.397
+Other Capital	T3 nonAI after	0.1032	0.103
+Other Capital	T3 AI after	0.0078	0.008
+Other Capital	T4 interaction	-0.3222	-0.322
+Other Capital	T4 standard error	0.2943	0.294
+Other Capital	T4 constant	0.2064	0.206
+Other Capital	T4 R2	0.3399	0.34
+Other Capital	T5 interaction	-0.3373	-0.337
+Other Capital	T5 standard error	0.2320	0.232
+College Labor	T3 full	0.2991	0.299
+College Labor	T3 nonAI to 2021	0.1768	0.177
+College Labor	T3 AI to 2021	0.7449	0.745
+College Labor	T3 nonAI after	0.5068	0.507
+College Labor	T3 AI after	0.6759	0.676
+College Labor	T4 interaction	-0.3990	-0.399
+College Labor	T4 standard error	0.1367	0.137
+College Labor	T4 constant	0.3046	0.305
+College Labor	T4 R2	0.2935	0.294
+College Labor	T5 interaction	-0.4096	-0.41
+College Labor	T5 standard error	0.1354	0.135
+Non College Labor	T3 full	-0.0517	-0.052
+Non College Labor	T3 nonAI to 2021	-0.1073	-0.107
+Non College Labor	T3 AI to 2021	-0.0029	-0.003
+Non College Labor	T3 nonAI after	0.4350	0.435
+Non College Labor	T3 AI after	0.1805	0.18
+Non College Labor	T4 interaction	-0.3590	-0.359
+Non College Labor	T4 standard error	0.1375	0.137
+Non College Labor	T4 constant	-0.0468	-0.0468
+Non College Labor	T4 R2	0.3651	0.365
+Non College Labor	T5 interaction	-0.4493	-0.449
+Non College Labor	T5 standard error	0.1362	0.136
+Energy Intermediates	T3 full	-0.0414	-0.041
+Energy Intermediates	T3 nonAI to 2021	-0.0654	-0.065
+Energy Intermediates	T3 AI to 2021	0.0133	0.013
+Energy Intermediates	T3 nonAI after	0.0964	0.096
+Energy Intermediates	T3 AI after	-0.0118	-0.012
+Energy Intermediates	T4 interaction	-0.1868	-0.187
+Energy Intermediates	T4 standard error	0.1584	0.158
+Energy Intermediates	T4 constant	-0.0388	-0.0388
+Energy Intermediates	T4 R2	0.0906	0.091
+Energy Intermediates	T5 interaction	-0.2054	-0.205
+Energy Intermediates	T5 standard error	0.1664	0.166
+Materials Intermediates	T3 full	-0.0940	-0.094
+Materials Intermediates	T3 nonAI to 2021	-0.1595	-0.16
+Materials Intermediates	T3 AI to 2021	0.1363	0.136
+Materials Intermediates	T3 nonAI after	0.0711	0.071
+Materials Intermediates	T3 AI after	-0.0354	-0.035
+Materials Intermediates	T4 interaction	-0.4023	-0.402
+Materials Intermediates	T4 standard error	0.3671	0.367
+Materials Intermediates	T4 constant	-0.0884	-0.0884
+Materials Intermediates	T4 R2	0.2156	0.216
+Materials Intermediates	T5 interaction	-0.4030	-0.403
+Materials Intermediates	T5 standard error	0.3821	0.382
+Services Intermediates	T3 full	0.5970	0.597
+Services Intermediates	T3 nonAI to 2021	0.3502	0.35
+Services Intermediates	T3 AI to 2021	1.1068	1.107
+Services Intermediates	T3 nonAI after	1.9752	1.975
+Services Intermediates	T3 AI after	1.6723	1.672
+Services Intermediates	T4 interaction	-1.0595	-1.059
+Services Intermediates	T4 standard error	0.5040	0.504
+Services Intermediates	T4 constant	0.6117	0.612
+Services Intermediates	T4 R2	0.1199	0.12
+Services Intermediates	T5 interaction	-0.4154	-0.415
+Services Intermediates	T5 standard error	0.7950	0.795

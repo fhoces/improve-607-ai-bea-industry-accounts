@@ -1,0 +1,12 @@
+choice	options	chosen	why	place in the paper
+Release of the accounts	April 2025 (1997 to 2023); April 2026 (1997 to 2024)	April 2025	the only release that ends in 2023; BEA's page linked it from 2025 to March 2026 (Internet Archive)	pages 6 and 7 (PDF 7 and 8)
+Outcome	Integrated TFP Growth in the growth decomposition; official BLS TFP in the same workbook	Integrated TFP Growth	the paper uses the contributions to industry output growth from this account	page 6 (PDF 7)
+Unit of growth	log growth; percent change	log growth in points, as printed in the file (productivity growth with three decimals)	that is how the account prints it	page 7 (PDF 8)
+AI use in 2022	used only; used or tested	used or tested, percent of all companies, don't know kept in the base	stated in the paper; gives its Table 1	page 4 (PDF 5)
+Percentile rule	15th of the 19 ordered values (19 x 0.75, rounded up) or interpolation; the sector at the cut in or out	15th ordered value; the sector at the cut (55) counts as AI intensive	gives the five sectors of the paper's Table 2, known when the rule was written. The paper prints 7.1 as the cut, ours is 7.5. Other sets of sectors: out/second_check.txt	pages 6, 8 and 14 (PDF 7, 9 and 15), Table 2
+Years after	2022 and 2023; 2021 to 2023	2022 and 2023	footnote 6 of the paper and its count of observations	pages 7 and 8 (PDF 8 and 9)
+Weights	none; by size	none	stated	page 12 (PDF 13)
+Industries	63; 61	61, government dropped	stated	pages 7 and 8 (PDF 8 and 9)
+Sector of an industry	NAICS	first two digits of the NAICS code in the accounts' own sheet	standard; gives the paper's counts of observations	page 8 (PDF 9)
+Standard error	clustered regression; the variance of Borusyak, Jaravel and Spiess	two-way regression clustered on 19 sectors	not part of the match rule; the coefficient is the same number in both estimators	page 8 (PDF 9)
+Labor productivity (secondary)	log growth of the index; other	log growth of the index in the levels file, times 100	the growth file has no line for it	page 10 (PDF 11)

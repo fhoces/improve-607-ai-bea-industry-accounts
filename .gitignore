@@ -1,0 +1,6 @@
+__pycache__/
+*.pdf
+*.zip
+improved/inputs/ilpa/
+improved/inputs/abs/
+improved/out/panel.csv

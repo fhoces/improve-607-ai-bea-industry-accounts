@@ -1,0 +1,9 @@
+sectors with high AI use | effect, dummy regression | standard error | effect, imputation | treated | observations
+the five highest (51, 53, 54, 55, 61) | 2.146090 | 0.5988 | 2.146090 | 22 | 1586
+above the 15th ordered value of 19, not at it (sector 55 leaves) | 1.943472 | 0.6109 | 1.943472 | 20 | 1586
+at or above 7.1 percent (sectors 52 and 71 enter) | 1.214755 | 0.8595 | 1.214755 | 34 | 1586
+the five highest, sector 51 left out of the data | 2.552896 | 0.7317 | 2.552896 | 14 | 1482
+the five highest, sector 53 left out of the data | 1.766758 | 0.4560 | 1.766758 | 18 | 1534
+the five highest, sector 54 left out of the data | 2.402608 | 0.7380 | 2.402608 | 16 | 1508
+the five highest, sector 55 left out of the data | 2.011870 | 0.6032 | 2.011870 | 20 | 1560
+the five highest, sector 61 left out of the data | 2.131732 | 0.6363 | 2.131732 | 20 | 1560
