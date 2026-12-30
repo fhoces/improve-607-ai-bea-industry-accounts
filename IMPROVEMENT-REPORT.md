@@ -5,8 +5,8 @@
 | Study | Early Estimates of the Impact of AI Within BEA's Industry Economic Accounts |
 | Authors | Tina Highfill and Jon D. Samuels, 2026 |
 | Version used | BEA Working Paper WP2026-3, February 2026, https://doi.org/10.66137/PEVZ1322 |
-| Census score before | 3 of 7: code and data not published; the inputs are public tables of statistical agencies, which count as raw data |
-| Census score after | 7 of 7: the whole chain runs from the agencies' public tables and gives the published number; mark "our code" |
+| Census score before | 2 of 6: code and data not published; the inputs are public tables of statistical agencies, which count as raw data |
+| Census score after | 6 of 6: the whole chain runs from the agencies' public tables and gives the published number; mark "our code" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol; the second check was made by another run of the same model |
 | Cost | 3.91 dollars at API list prices: 2.03 for the searches, the code and its checks and 1.88 for the second check and this repository |
@@ -14,7 +14,7 @@
 ## 1. Summary
 The paper names its public sources and its equation, but publishes no code and does not say which release of the accounts or which survey
 table it used. This work identifies both and adds Python code from the public files to the main table. The main estimate comes out at 2.1461
-against the published 2.146 (Table 4, row 1), which moves the study from 3 to 7 of 7.
+against the published 2.146 (Table 4, row 1), which moves the study from 2 to 6 of 6.
 
 The code starts from productivity growth by industry as the accounts publish it, ready made. It counts as a start from raw data because the
 census treats an agency's published tables as raw. The regression and the sorting of industries by AI use are the paper's own calculation,
