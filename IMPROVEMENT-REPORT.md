@@ -96,3 +96,7 @@ It downloads about 3 MB and takes under a minute.
 `improved/`: `code/`, `run.sh`, `requirements.txt`, `README.md`, `inputs/SOURCES.tsv`, and `out/` with `checks.txt`, `second_check.txt`,
 `comparison.tsv`, `choices.tsv` and `ai_use.tsv`. Running the code also writes `out/panel.csv`, the agencies' numbers in one table, which
 is not kept here. The authors' paper is not here: the top `README.md` says where it is.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 6 of 6, does not change.
